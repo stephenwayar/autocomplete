@@ -7,9 +7,9 @@
     "safari >=11"
   ],
   "scripts": {
-    "dev": "npx @withfig/autocomplete-tools dev",
+    "dev": "node init && npx @withfig/autocomplete-tools dev",
     "create-spec": "npx @withfig/autocomplete-tools create-spec",
-    "build": "npx @withfig/autocomplete-tools compile",
+    "build": "node init && npx @withfig/autocomplete-tools compile",
     "lint": "eslint '**/*.ts' && npx prettier --check '**/*.ts'",
     "lint:fix": "eslint '**/*.ts' --fix && npx prettier --write '**/*.ts'",
     "test": "tsc --noEmit && echo 'All specs passed validation. You are ready to push!'",
@@ -20,7 +20,7 @@
   "fig": {
     "dev": {
       "description": "Watching and compile .ts files in ./src",
-      "icon": "fig://template?badge=🛠",
+      "icon": "fig://template?badge=\ud83d\udee0",
       "priority": 100
     },
     "create-spec": {
